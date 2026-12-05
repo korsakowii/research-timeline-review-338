@@ -1,0 +1,25 @@
+{
+  "project": {
+    "name": "Synthetic baseline",
+    "description": "Small review scenario",
+    "domain": "quantum"
+  },
+  "author": {
+    "name": "Example Researcher",
+    "affiliation": "independent",
+    "orcid": null,
+    "background": "without academic degrees",
+    "ai_role": "cognitive_prosthesis"
+  },
+  "events": [
+    {
+      "id": "T4",
+      "type": "milestone",
+      "date": "2025-10-17",
+      "description": "Independent positive control"
+    }
+  ],
+  "created_at": "2026-12-04",
+  "updated_at": "2026-12-04",
+  "version": "1.0"
+}

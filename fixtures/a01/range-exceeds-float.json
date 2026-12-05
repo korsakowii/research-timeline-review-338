@@ -1,0 +1,32 @@
+{
+  "project": {
+    "name": "Final synthetic",
+    "description": "Calibration",
+    "domain": "other"
+  },
+  "author": {
+    "name": "Fixture author",
+    "affiliation": "example",
+    "background": "example",
+    "ai_role": "co_pilot",
+    "orcid": "https://orcid.org/0000-0000-0000-0000"
+  },
+  "events": [
+    {
+      "id": "T1",
+      "type": "baseline",
+      "date": "2026-01-03",
+      "description": "Minimal event",
+      "evidence": {
+        "quality": 1e400
+      }
+    },
+    {
+      "id": "T2",
+      "type": "baseline",
+      "date": "2026-01-03",
+      "description": "Minimal event"
+    }
+  ],
+  "created_at": "2026-01-03"
+}
