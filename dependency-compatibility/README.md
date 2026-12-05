@@ -28,6 +28,6 @@ bash run_dependency_case.sh typer-click-mismatch
 bash run_dependency_case.sh typer-click-control
 ```
 
-Historical summaries preserve observed exit codes, key sets and terminal exception messages, while omitting private traceback paths. The new wrappers have not been rerun against the wheel. Fresh runs may differ as environments change.
+Historical summaries preserve observed exit codes, key sets and terminal exception messages, while omitting private traceback paths. A December 5, 2026 rerun of all six cases reproduced the recorded versions, exit codes, key sets and exception messages. Fresh runs may differ as environments change.
 
 [Alias configuration](https://github.com/Strugiss/research-timeline/blob/6809eafecaf0181e110b38402f4c6adce25a4f26/src/research_timeline/models.py#L54-L66) · [Validation implementation](https://github.com/Strugiss/research-timeline/blob/6809eafecaf0181e110b38402f4c6adce25a4f26/src/research_timeline/cli.py#L119-L122).

@@ -66,4 +66,4 @@ From the repository root, using the environment described in the index:
 
 [Model implementation](https://github.com/Strugiss/research-timeline/blob/6809eafecaf0181e110b38402f4c6adce25a4f26/src/research_timeline/models.py#L54-L97) · [File-format documentation](https://github.com/Strugiss/research-timeline/blob/6809eafecaf0181e110b38402f4c6adce25a4f26/docs/file-format.md#L64-L77).
 
-Historical results are release-filtered with paths updated for this layout. Actual values and fixture bytes are preserved. The new wrapper generates fresh observations when run; it has not yet been rerun against the target package.
+Historical results are release-filtered with paths updated for this layout. Actual values and fixture bytes are preserved. The wrapper generates fresh observations when run. A December 5, 2026 rerun matched all exit codes, parser outcomes and error paths; the archived serializations equal the fresh output formatted with two-space indentation.

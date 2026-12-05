@@ -37,7 +37,7 @@ def main():
         def run(*command):
             p = subprocess.run([CLI, *command], cwd=root, capture_output=True,
                                text=True, timeout=30, check=False,
-                               env={**os.environ, "NO_COLOR": "1", "TERM": "dumb"})
+                               env={**os.environ, "NO_COLOR": "1", "TERM": "dumb", "COLUMNS": "400"})
             print(json.dumps({"command": list(command), "exit": p.returncode,
                               "stdout": p.stdout.replace(str(root), "<scratch>"),
                               "error": p.stderr.strip().splitlines()[-1] if p.stderr.strip() else ""}))

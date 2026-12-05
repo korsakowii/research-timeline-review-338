@@ -42,6 +42,6 @@ The dependency comparisons use separate environments; follow their [instructions
 - `reproduce_*.py`: fresh observation runners using temporary copies.
 - `SHA256SUMS`: checksums of the distributed files.
 
-The observed results derive from December 4, 2026 experiments on the published wheel with CPython 3.11.9 on macOS. Reorganization preserves the relevant archived fixture and output bytes; results tables are release-filtered or sanitized as identified. The reorganized runners have not yet been rerun against the wheel. These probes do not establish exhaustive platform or dependency coverage.
+The observed results derive from December 4, 2026 experiments on the published wheel with CPython 3.11.9 on macOS. Reorganization preserves the relevant archived fixture and output bytes; results tables are release-filtered or sanitized as identified. On December 5, 2026 the runners were rerun from a clean checkout following these instructions (CPython 3.11.9, macOS); exit codes and semantic observations matched the historical results, and fresh exports were byte-identical. Hashes of files written by `log` differ only through the `updated_at` date. These probes do not establish exhaustive platform or dependency coverage.
 
 All research examples are synthetic. AI assistance was used for technical probes and preparation of these reproduction materials. This repository contains supporting technical evidence, not the formal peer-review recommendation.
