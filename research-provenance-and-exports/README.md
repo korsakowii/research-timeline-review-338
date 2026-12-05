@@ -47,4 +47,4 @@ From the repository root, after following the [installation instructions](../REA
 
 [Observed environment](requirements/observed-export-environment.txt) · [PROV implementation](https://github.com/Strugiss/research-timeline/blob/6809eafecaf0181e110b38402f4c6adce25a4f26/src/research_timeline/cli.py#L831-L916) · [PROV-O](https://www.w3.org/TR/prov-o/) · [JSON-LD](https://www.w3.org/TR/json-ld11/).
 
-The checked-in exports and controls are byte-preserved historical artifacts. The new runner prints fresh observations in a scratch directory and has not yet been rerun against the wheel.
+The checked-in exports and controls are byte-preserved historical artifacts. The runner prints fresh observations in a scratch directory. A December 5, 2026 rerun reproduced byte-identical JSON-LD, Markdown and PROV exports and query rows 0 / 1 / 3.

@@ -1,4 +1,4 @@
-0ccc221c3a75503979aa9460308fd8419dad61d6ff3ab9d7d109bb4529fda9d3  ./.gitignore
+de79cc736fc19178e389575f48ecb2962646b77fe7d67acf2ea5e8c7b7335e88  ./.gitignore
 b024adc57d4eef29ddaa089518aec6dd35fb02bc89879e54c2f44b271a86b242  ./data-integrity-and-contracts/fixtures/metric-baseline.json
 dbc32817b3f1ce611d18df17bb3a1ab4bd309b13fbef9f5f6f4e4215b6171d0f  ./data-integrity-and-contracts/fixtures/minimal-timeline.json
 3cc0a9bd42b0402e7c6b980f9887660d89b390836f36c7e20043fb22a1174f20  ./data-integrity-and-contracts/fixtures/missing-events.json
@@ -8,14 +8,14 @@ d4c81f62566b62723b3daebb3549831a6d24eeb863b8bee045ae36c12a62bb2e  ./data-integri
 dbc32817b3f1ce611d18df17bb3a1ab4bd309b13fbef9f5f6f4e4215b6171d0f  ./data-integrity-and-contracts/observed/explicit-api-serialization.json
 87da0c9fa42cd9fecd0db5408ac00f82cde324ba8438f5582cfa0a49ab1fa4c9  ./data-integrity-and-contracts/observed/model-contract-results.json
 d1c60308c0628c2d7a0b6b22b764dc657da1cb68e1d98df3c023d5a408bd9d5a  ./data-integrity-and-contracts/observed/strict-json-results.json
-16f8e8bfbe7c5111405e856f891e6ce455ccb37606b7f6b06cb410c043308555  ./data-integrity-and-contracts/README.md
+b00dc9af64046758f4ed57ac7531d310de02fa3a831671d04c8d06384bdeac65  ./data-integrity-and-contracts/README.md
 852d153c312ea5eb547a27835661ab9d4116c4bc4aabf01ac8cd755d1955e84b  ./data-integrity-and-contracts/reproduce_data_contracts.py
 fa7cc0b7b901612af541046deec7898369a7aae138a06e82cb0dcfab54289717  ./dependency-compatibility/fixtures/dependency-control-timeline.json
 cac64c8dddba46caaf67da9780480a68c43ccd943baee60d8e9dc126a9b8724e  ./dependency-compatibility/observed/dependency-comparison-results.json
-09c7497496af642465062d4c41021c70fa66df9a032cf6a2b134d36dd9715d06  ./dependency-compatibility/README.md
-98b1eb694a3649e9a997dee1dd1b06fa94d05de7a99ed4f1ef31cdf0ca760032  ./dependency-compatibility/reproduce_dependency_compatibility.py
+005d84d4fbd7e6ab57f17cc5fd289b5d8e535187fd59e3e13d9c7ed9843ccf5f  ./dependency-compatibility/README.md
+6cb93841b08387ea6a25475145e3539fe0e01ce03136ca52a1b55b82ad71ef7d  ./dependency-compatibility/reproduce_dependency_compatibility.py
 121cbf923131d96738878a74b570829bb2e90189b7f1b7cf121639a40b1f09be  ./dependency-compatibility/run_dependency_case.sh
-0f7900178e7ea00067198374493a8fb33489f61ef935ab599ba5678af15e6279  ./README.md
+534dedb73e339784b46912a1e7351c39dbb2ea947045be1396d52c9f436da4f9  ./README.md
 892692e2cb9c38763b29cff92bd99d386a870e700a68048ad67d2602f4f4c72a  ./requirements/modern-runtime.txt
 4d9bc1eb194f2ea86649bccc98678ed12621a15450a638cf3b46779ea43974ac  ./requirements/research-timeline-0.3.2-wheel.txt
 5667dfda4e5015dd46b59b110b223fd8fa35d7b968a2b2373f024a728c69f50f  ./research-provenance-and-exports/controls/independent-provenance-chain.ttl
@@ -25,6 +25,6 @@ cac64c8dddba46caaf67da9780480a68c43ccd943baee60d8e9dc126a9b8724e  ./dependency-c
 a393fa5b022509ef33ebede3cf7ed38138981c30f383a5d0faf24831e17f02c2  ./research-provenance-and-exports/observed/jsonld-export.jsonld
 05d0ec0ac7c3236f5d8b3174da3faac0e712a75b3cb27238e33bef1a7f9230bd  ./research-provenance-and-exports/observed/markdown-export.md
 e16021496489d857fd3fd0ecf1ac4176352247703389a69228c32f9d4884f8a9  ./research-provenance-and-exports/observed/prov-export.jsonld
-6b1d2b9b414b32af0c96b8802605ff16ac6bd598af238d7cc25d5512fccfe67c  ./research-provenance-and-exports/README.md
+dea38d1f21d3a4e01f203dbb0df1729b05118993b2b3585eadbd0510ba879b8f  ./research-provenance-and-exports/README.md
 8dc4500609f2249130f92e9cd82c82e39d256a1ed77d3d68919e74e1fea3e0b8  ./research-provenance-and-exports/reproduce_export_integrity.py
 186aab3e02cf1407e4fe7de4c99adbd42747f15f53bf9282fb1f8efde4006b5c  ./research-provenance-and-exports/requirements/observed-export-environment.txt
