@@ -1,0 +1,39 @@
+{
+  "release": "0.3.2",
+  "python": "3.11.9",
+  "rdflib": "7.6.0",
+  "DOI": {
+    "structured_input": "10.99999/fixture-structured",
+    "subjectOf_for_structured_input": {
+      "@type": "CreativeWork",
+      "name": "Evidence for T10"
+    },
+    "structured_doi_anywhere_in_jsonld": false,
+    "structured_doi_in_markdown": true,
+    "job_control": [
+      "fixture-job"
+    ],
+    "doi_as_explicit_link_alternative": [
+      "https://doi.org/10.99999/fixture-as-link"
+    ]
+  },
+  "PROV": {
+    "generated_edge_targets": [
+      "Literal"
+    ],
+    "association_edge_targets": [
+      "Literal"
+    ],
+    "join_rows_export": 0,
+    "join_rows_independent_turtle": 1,
+    "join_rows_object_encoding_only": 3,
+    "date_predicate_datatypes": {
+      "http://www.w3.org/ns/prov#startedAtTime": [
+        "http://www.w3.org/2001/XMLSchema#date"
+      ],
+      "http://www.w3.org/ns/prov#endedAtTime": [
+        "http://www.w3.org/2001/XMLSchema#date"
+      ]
+    }
+  }
+}

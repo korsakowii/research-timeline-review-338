@@ -1,0 +1,77 @@
+[
+  {
+    "version": "0.3.2",
+    "fixture": "../fixtures/minimal-timeline.json",
+    "cli_exit": 0,
+    "model_accepts": true,
+    "draft7_error_paths": []
+  },
+  {
+    "version": "0.3.2",
+    "fixture": "../observed/default-api-serialization.json",
+    "cli_exit": 1,
+    "model_accepts": true,
+    "draft7_error_paths": [
+      [
+        "events",
+        0,
+        "end_date"
+      ],
+      [
+        "events",
+        0,
+        "metrics"
+      ],
+      [
+        "events",
+        0,
+        "evidence"
+      ]
+    ]
+  },
+  {
+    "version": "0.3.2",
+    "fixture": "../observed/explicit-api-serialization.json",
+    "cli_exit": 0,
+    "model_accepts": true,
+    "draft7_error_paths": []
+  },
+  {
+    "version": "0.3.2",
+    "fixture": "../fixtures/nested-metric.json",
+    "cli_exit": 1,
+    "model_accepts": true,
+    "draft7_error_paths": [
+      [
+        "events",
+        0,
+        "metrics",
+        "nested"
+      ]
+    ]
+  },
+  {
+    "version": "0.3.2",
+    "fixture": "../fixtures/numeric-job-id.json",
+    "cli_exit": 1,
+    "model_accepts": true,
+    "draft7_error_paths": [
+      [
+        "events",
+        0,
+        "evidence",
+        "job_ids",
+        0
+      ]
+    ]
+  },
+  {
+    "version": "0.3.2",
+    "fixture": "../fixtures/missing-events.json",
+    "cli_exit": 1,
+    "model_accepts": true,
+    "draft7_error_paths": [
+      []
+    ]
+  }
+]

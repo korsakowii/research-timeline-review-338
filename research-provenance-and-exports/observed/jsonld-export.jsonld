@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ResearchProject",
+  "name": "Synthetic replay",
+  "description": "Independent fixture",
+  "author": {
+    "@type": "Person",
+    "name": "Synthetic Author",
+    "affiliation": "Test Lab",
+    "orcid": ""
+  },
+  "dateCreated": null,
+  "dateModified": null,
+  "hasPart": [
+    {
+      "@type": "Event",
+      "identifier": "T10",
+      "name": "First sample DOI",
+      "startDate": "2024-03-01",
+      "description": "First sample DOI",
+      "endDate": "2024-03-02",
+      "subjectOf": {
+        "@type": "CreativeWork",
+        "name": "Evidence for T10"
+      }
+    },
+    {
+      "@type": "Event",
+      "identifier": "T11",
+      "name": "Second sample link",
+      "startDate": "2024-03-03",
+      "description": "Second sample link",
+      "subjectOf": {
+        "@type": "CreativeWork",
+        "name": "Evidence for T11",
+        "identifier": [
+          "fixture-job"
+        ],
+        "sameAs": [
+          "https://doi.org/10.99999/fixture-as-link"
+        ]
+      }
+    }
+  ]
+}

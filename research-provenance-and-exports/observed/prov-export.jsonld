@@ -1,0 +1,84 @@
+{
+  "@context": {
+    "prov": "http://www.w3.org/ns/prov#",
+    "rt": "https://github.com/Strugiss/research-timeline#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "urn:research-timeline:synthetic-replay",
+      "@type": "prov:Bundle",
+      "prov:label": "Synthetic replay",
+      "rt:description": "Independent fixture",
+      "rt:domain": "test"
+    },
+    {
+      "@id": "urn:research-timeline:synthetic-replay:agent:author",
+      "@type": "prov:Person",
+      "prov:label": "Synthetic Author",
+      "rt:affiliation": "Test Lab"
+    },
+    {
+      "@id": "urn:research-timeline:synthetic-replay:agent:ai",
+      "@type": "prov:SoftwareAgent",
+      "rt:role": "none"
+    },
+    {
+      "@id": "urn:research-timeline:synthetic-replay:event:T10",
+      "@type": "prov:Activity",
+      "prov:label": "First sample DOI",
+      "prov:startedAtTime": {
+        "@value": "2024-03-01",
+        "@type": "xsd:date"
+      },
+      "prov:wasAssociatedWith": [
+        "urn:research-timeline:synthetic-replay:agent:author",
+        "urn:research-timeline:synthetic-replay:agent:ai"
+      ],
+      "prov:endedAtTime": {
+        "@value": "2024-03-02",
+        "@type": "xsd:date"
+      },
+      "rt:type": "experiment"
+    },
+    {
+      "@id": "urn:research-timeline:synthetic-replay:event:T10:evidence:doi",
+      "@type": "prov:Entity",
+      "rt:kind": "doi",
+      "rt:value": "10.99999/fixture-structured",
+      "prov:wasGeneratedBy": "urn:research-timeline:synthetic-replay:event:T10"
+    },
+    {
+      "@id": "urn:research-timeline:synthetic-replay:event:T11",
+      "@type": "prov:Activity",
+      "prov:label": "Second sample link",
+      "prov:startedAtTime": {
+        "@value": "2024-03-03",
+        "@type": "xsd:date"
+      },
+      "prov:wasAssociatedWith": [
+        "urn:research-timeline:synthetic-replay:agent:author",
+        "urn:research-timeline:synthetic-replay:agent:ai"
+      ],
+      "rt:type": "experiment"
+    },
+    {
+      "@id": "urn:research-timeline:synthetic-replay:event:T11:evidence:job_ids",
+      "@type": "prov:Entity",
+      "rt:kind": "job_ids",
+      "rt:value": [
+        "fixture-job"
+      ],
+      "prov:wasGeneratedBy": "urn:research-timeline:synthetic-replay:event:T11"
+    },
+    {
+      "@id": "urn:research-timeline:synthetic-replay:event:T11:evidence:data_links",
+      "@type": "prov:Entity",
+      "rt:kind": "data_links",
+      "rt:value": [
+        "https://doi.org/10.99999/fixture-as-link"
+      ],
+      "prov:wasGeneratedBy": "urn:research-timeline:synthetic-replay:event:T11"
+    }
+  ]
+}

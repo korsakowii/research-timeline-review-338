@@ -1,0 +1,7 @@
+@prefix p: <http://www.w3.org/ns/prov#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix f: <https://example.invalid/> .
+f:output a p:Entity ; p:wasGeneratedBy f:run .
+f:run a p:Activity ; p:wasAssociatedWith f:operator ;
+    p:startedAtTime "2024-03-01T00:00:00Z"^^xsd:dateTime .
+f:operator a p:Person .

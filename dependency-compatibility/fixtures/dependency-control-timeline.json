@@ -1,0 +1,21 @@
+{
+  "project": {
+    "name": "Synthetic",
+    "description": "Synthetic",
+    "domain": "other"
+  },
+  "author": {
+    "name": "Reviewer test",
+    "affiliation": "Independent",
+    "background": "Synthetic",
+    "ai_role": "co_pilot"
+  },
+  "events": [
+    {
+      "id": "T2",
+      "type": "control",
+      "date": "2025-06-09",
+      "description": "Dependency control"
+    }
+  ]
+}

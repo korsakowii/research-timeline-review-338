@@ -1,0 +1,39 @@
+{
+  "project": {
+    "name": "Synthetic replay",
+    "description": "Independent fixture",
+    "domain": "test"
+  },
+  "author": {
+    "name": "Synthetic Author",
+    "affiliation": "Test Lab",
+    "background": "test",
+    "ai_role": "none"
+  },
+  "events": [
+    {
+      "id": "T10",
+      "type": "experiment",
+      "date": "2024-03-01",
+      "end_date": "2024-03-02",
+      "description": "First sample DOI",
+      "evidence": {
+        "doi": "10.99999/fixture-structured"
+      }
+    },
+    {
+      "id": "T11",
+      "type": "experiment",
+      "date": "2024-03-03",
+      "description": "Second sample link",
+      "evidence": {
+        "job_ids": [
+          "fixture-job"
+        ],
+        "data_links": [
+          "https://doi.org/10.99999/fixture-as-link"
+        ]
+      }
+    }
+  ]
+}

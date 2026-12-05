@@ -1,0 +1,22 @@
+[
+  {
+    "version": "0.3.2",
+    "fixture": "../fixtures/metric-baseline.json",
+    "value": "0.5",
+    "log_exit": 0,
+    "validate_after_exit": 0,
+    "strict_json_after": true,
+    "before_sha256": "b024adc57d4eef29ddaa089518aec6dd35fb02bc89879e54c2f44b271a86b242",
+    "after_sha256": "823525f64006fcc10309001eaf6c2f56f0355e030751c5ab966c98214a32ffac"
+  },
+  {
+    "version": "0.3.2",
+    "fixture": "../fixtures/metric-baseline.json",
+    "value": "NaN",
+    "log_exit": 0,
+    "validate_after_exit": 0,
+    "strict_json_after": false,
+    "before_sha256": "b024adc57d4eef29ddaa089518aec6dd35fb02bc89879e54c2f44b271a86b242",
+    "after_sha256": "671d2abcb4ea2cd55decc9a29b0452a541c3298dc25e58ec15c8f0fd6cb1a752"
+  }
+]

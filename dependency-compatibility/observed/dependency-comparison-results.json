@@ -1,0 +1,232 @@
+{
+  "release": "0.3.2",
+  "historical": true,
+  "description": "Recorded December 4, 2026 observations, with local traceback paths and unrelated help text omitted.",
+  "cases": [
+    {
+      "case": "pydantic-floor",
+      "versions": {
+        "research-timeline": "0.3.2",
+        "pydantic": "2.5.0",
+        "jsonschema": "4.26.0",
+        "typer": "0.28.0",
+        "click": "8.5.1",
+        "rich": "15.0.0"
+      },
+      "python": "3.11.9",
+      "observations": [
+        {
+          "serialization_keys": {
+            "event_default": [
+              "description",
+              "end_date",
+              "event_date",
+              "event_type",
+              "evidence",
+              "id",
+              "metrics",
+              "tags"
+            ],
+            "timeline_default": [
+              "description",
+              "end_date",
+              "event_date",
+              "event_type",
+              "evidence",
+              "id",
+              "metrics",
+              "tags"
+            ],
+            "event_alias": [
+              "date",
+              "description",
+              "end_date",
+              "evidence",
+              "id",
+              "metrics",
+              "tags",
+              "type"
+            ],
+            "timeline_alias": [
+              "date",
+              "description",
+              "end_date",
+              "evidence",
+              "id",
+              "metrics",
+              "tags",
+              "type"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "case": "pydantic-control",
+      "versions": {
+        "research-timeline": "0.3.2",
+        "pydantic": "2.14.4",
+        "jsonschema": "4.26.0",
+        "typer": "0.28.0",
+        "click": "8.5.1",
+        "rich": "15.0.0"
+      },
+      "python": "3.11.9",
+      "observations": [
+        {
+          "serialization_keys": {
+            "event_default": [
+              "date",
+              "description",
+              "end_date",
+              "evidence",
+              "id",
+              "metrics",
+              "tags",
+              "type"
+            ],
+            "timeline_default": [
+              "date",
+              "description",
+              "end_date",
+              "evidence",
+              "id",
+              "metrics",
+              "tags",
+              "type"
+            ],
+            "event_alias": [
+              "date",
+              "description",
+              "end_date",
+              "evidence",
+              "id",
+              "metrics",
+              "tags",
+              "type"
+            ],
+            "timeline_alias": [
+              "date",
+              "description",
+              "end_date",
+              "evidence",
+              "id",
+              "metrics",
+              "tags",
+              "type"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "case": "jsonschema-floor",
+      "versions": {
+        "research-timeline": "0.3.2",
+        "pydantic": "2.14.4",
+        "jsonschema": "4.0.0",
+        "typer": "0.29.3",
+        "click": "8.5.1",
+        "rich": "15.0.0"
+      },
+      "python": "3.11.9",
+      "observations": [
+        {
+          "command": [
+            "research-timeline",
+            "validate",
+            "--file",
+            "fixture.json"
+          ],
+          "exit": 1,
+          "stdout_summary": "",
+          "error_summary": "AttributeError: type object 'Draft7Validator' has no attribute 'FORMAT_CHECKER'"
+        }
+      ]
+    },
+    {
+      "case": "jsonschema-control",
+      "versions": {
+        "research-timeline": "0.3.2",
+        "pydantic": "2.14.4",
+        "jsonschema": "4.26.0",
+        "typer": "0.29.3",
+        "click": "8.5.1",
+        "rich": "15.0.0"
+      },
+      "python": "3.11.9",
+      "observations": [
+        {
+          "command": [
+            "research-timeline",
+            "validate",
+            "--file",
+            "fixture.json"
+          ],
+          "exit": 0,
+          "stdout_summary": "[OK] Timeline is valid!",
+          "error_summary": ""
+        },
+        {
+          "command": [
+            "research-timeline",
+            "validate",
+            "--file",
+            "fixture.json"
+          ],
+          "exit": 1,
+          "stdout_summary": "[ERROR] Validation failed:\n  [ERROR] events/0/date: '2025-02-30' is not a 'date'\n  [ERROR] events/0/date: invalid date '2025-02-30'",
+          "error_summary": ""
+        }
+      ]
+    },
+    {
+      "case": "typer-click-mismatch",
+      "versions": {
+        "research-timeline": "0.3.2",
+        "pydantic": "2.14.4",
+        "jsonschema": "4.26.0",
+        "typer": "0.9.0",
+        "click": "8.5.1",
+        "rich": "15.0.0"
+      },
+      "python": "3.11.9",
+      "observations": [
+        {
+          "command": [
+            "research-timeline",
+            "log",
+            "--help"
+          ],
+          "exit": 1,
+          "stdout_summary": "",
+          "error_summary": "TypeError: TyperArgument.make_metavar() takes 1 positional argument but 2 were given"
+        }
+      ]
+    },
+    {
+      "case": "typer-click-control",
+      "versions": {
+        "research-timeline": "0.3.2",
+        "pydantic": "2.14.4",
+        "jsonschema": "4.26.0",
+        "typer": "0.9.0",
+        "click": "8.1.8",
+        "rich": "15.0.0"
+      },
+      "python": "3.11.9",
+      "observations": [
+        {
+          "command": [
+            "research-timeline",
+            "log",
+            "--help"
+          ],
+          "exit": 0,
+          "stdout_summary": "Usage: research-timeline log [OPTIONS] EVENT_ID",
+          "error_summary": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# Recorded runtime pins for the review wheel.
+annotated-doc==0.0.7
+annotated-types==0.8.0
+attrs==26.1.0
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+markdown-it-py==4.3.0
+mdurl==0.1.2
+pydantic==2.14.4
+pydantic-core==2.50.5
+pygments==2.21.0
+referencing==0.37.0
+rich==15.0.0
+rpds-py==2026.9.1
+shellingham==1.5.4
+typer==0.29.3
+typing-extensions==4.16.0
+typing-inspection==0.4.5
