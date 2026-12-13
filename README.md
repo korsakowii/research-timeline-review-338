@@ -1,6 +1,13 @@
-# research-timeline 0.3.2 — reproduction evidence
+# Research-timeline 0.3.2 review reproductions
 
-Synthetic reproduction materials for [pyOpenSci software submission #338](https://github.com/pyOpenSci/software-submission/issues/338), organized around data validation and reproducibility. The [author-designated final-check release](https://github.com/pyOpenSci/software-submission/issues/338#issuecomment-7420417877) is the sole target of this index.
+Can another tool read the timeline you just saved? In one synthetic case, both logging a NaN metric and validating the file succeeded. A strict JSON reader rejected the result. In another, a provenance export parsed successfully but returned no linked evidence in an RDF query.
+
+For developers maintaining research tools and researchers exchanging records, these examples trace a field from input through persistence to a downstream reader.
+
+- [Data integrity guide](docs/data-integrity-review-guide.md) and [coverage map](docs/data-integrity-review-guide.md#coverage-map) connect each example to its inputs, controls and observations.
+- [Review methodology and worksheet](docs/review-methodology.md) show how to test a round trip and interpret a provenance query.
+
+The [published follow-up](https://github.com/pyOpenSci/software-submission/issues/338#issuecomment-7435359425) belongs to [pyOpenSci submission #338](https://github.com/pyOpenSci/software-submission/issues/338). The public replay covers only the [author-designated 0.3.2 release](https://github.com/pyOpenSci/software-submission/issues/338#issuecomment-7420417877). Use the [wheel requirement](requirements/research-timeline-0.3.2-wheel.txt) for execution and the source revision for inspection.
 
 | Release | Upstream source | Published wheel SHA-256 |
 | --- | --- | --- |
@@ -32,7 +39,7 @@ python=.venv/bin/python
 "$python" research-provenance-and-exports/reproduce_export_integrity.py
 ```
 
-The dependency comparisons use separate environments; follow their [instructions](dependency-compatibility/README.md). The wheel hash pins the reviewed artifact. The [runtime requirements](requirements/modern-runtime.txt) preserve recorded runtime pins; unpinned transitive dependencies may resolve differently. Fresh probes report their installed versions.
+Inspect the printed observations, including the CLI exit of 1 for default serialization and the 0 / 1 / 3 query rows for the original graph and two controls. The dependency comparisons use separate environments; follow their [instructions](dependency-compatibility/README.md). The wheel hash pins the reviewed artifact. The [runtime requirements](requirements/modern-runtime.txt) preserve recorded runtime pins; unpinned transitive dependencies may resolve differently. Fresh probes report their installed versions.
 
 ## Evidence conventions
 
@@ -42,6 +49,6 @@ The dependency comparisons use separate environments; follow their [instructions
 - `reproduce_*.py`: fresh observation runners using temporary copies.
 - `SHA256SUMS`: checksums of the distributed files.
 
-The observed results derive from December 4, 2026 experiments on the published wheel with CPython 3.11.9 on macOS. Reorganization preserves the relevant archived fixture and output bytes; results tables are release-filtered or sanitized as identified. On December 5, 2026 the runners were rerun from a clean checkout following these instructions (CPython 3.11.9, macOS); exit codes and semantic observations matched the historical results, and fresh exports were byte-identical. Hashes of files written by `log` differ only through the `updated_at` date. These probes do not establish exhaustive platform or dependency coverage.
+The observed results derive from December 4, 2026 experiments on the published wheel with CPython 3.11.9 on macOS. Reorganization preserves the relevant archived fixture and output bytes; results tables are release-filtered or sanitized as identified. On December 5, 2026 the runners were rerun from a clean checkout following these instructions (CPython 3.11.9, macOS); exit codes and semantic observations matched the historical results, and fresh exports were byte-identical. Hashes of files written by `log` differ only through the `updated_at` date. Coverage excludes later releases and unlisted platform and dependency combinations.
 
 All research examples are synthetic. AI assistance was used for technical probes and preparation of these reproduction materials. This repository contains supporting technical evidence, not the formal peer-review recommendation.
